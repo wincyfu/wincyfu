@@ -1,4 +1,4 @@
-## Hi there 👋
+### Hi there 👋
 
 My Website: https://wincyfu.cn/en
 
@@ -9,7 +9,7 @@ My Website: https://wincyfu.cn/en
 - 💬 WeChat Official Account: **FuTalk 设计日记**
 - 📰 Newsletter: [FuTalk Design Notes (Quaily)](https://quaily.com/wincyfu)
 
-[[https://img.shields.io/twitter/follow/WincyFu?style=social]](https://x.com/WincyFu)
+<a href="https://x.com/WincyFu"><img src="https://img.shields.io/badge/Follow-@WincyFu-black?style=social&logo=x" alt="Follow WincyFu on X" /></a>
 
 ### My Products
 
@@ -23,8 +23,8 @@ A selection of my open-source tools, AI workflow skills, and web projects.
 
 | Project | What it does | Stars |
 | --- | --- | --- |
-| [**WincyStick-Beta**](https://github.com/wincyfu/WincyStick-Beta) | Lightweight macOS desktop sticky notes with quick capture, planning, automated reviews, and Obsidian sync. | [https://img.shields.io/github/stars/wincyfu/WincyStick-Beta?style=flat] |
-| [**ai-skills**](https://github.com/wincyfu/ai-skills) | Privacy-safe AI workflow skills, including `wincyfu-weekly-generator` for semi-automated AI/design weekly curation. | [https://img.shields.io/github/stars/wincyfu/ai-skills?style=flat] |
-| [**personal-website**](https://github.com/wincyfu/personal-website) | Bilingual portfolio, case studies, and product showcase powering `wincyfu.cn`. | [https://img.shields.io/github/stars/wincyfu/personal-website?style=flat] |
+| [**WincyStick-Beta**](https://github.com/wincyfu/WincyStick-Beta) | Lightweight macOS desktop sticky notes with quick capture, planning, automated reviews, and Obsidian sync. | <img src="https://img.shields.io/github/stars/wincyfu/WincyStick-Beta?style=flat" alt="GitHub Stars" /> |
+| [**ai-skills**](https://github.com/wincyfu/ai-skills) | Privacy-safe AI workflow skills, including `wincyfu-weekly-generator` for semi-automated AI/design weekly curation. | <img src="https://img.shields.io/github/stars/wincyfu/ai-skills?style=flat" alt="GitHub Stars" /> |
+| [**personal-website**](https://github.com/wincyfu/personal-website) | Bilingual portfolio, case studies, and product showcase powering `wincyfu.cn`. | <img src="https://img.shields.io/github/stars/wincyfu/personal-website?style=flat" alt="GitHub Stars" /> |
 
 [Explore more open-source projects →](https://github.com/wincyfu?tab=repositories)
